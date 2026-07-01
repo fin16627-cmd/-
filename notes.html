@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 笔记管理</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html" class="active">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1>📝 笔记管理</h1>
+      <p>AI 辅助整理你的学习笔记，构建知识网络</p>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="搜索笔记..." id="noteSearch">
+      </div>
+      <button class="filter-btn active">全部</button>
+      <button class="filter-btn">课程笔记</button>
+      <button class="filter-btn">读书摘要</button>
+      <button class="filter-btn">AI 总结</button>
+    </div>
+
+    <!-- Notes Cards -->
+    <div class="card-grid">
+
+      <div class="card">
+        <span class="card-tag blue">课程笔记</span>
+        <h3>Python 函数与模块</h3>
+        <p>函数定义、参数传递、作用域、lambda 表达式和模块导入方式的要点整理。</p>
+        <div class="card-footer">
+          <span>📅 2026-06-30</span>
+          <span>🏷 3 个标签</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag purple">AI 总结</span>
+        <h3>机器学习算法对比</h3>
+        <p>AI 自动总结的线性回归、决策树、SVM 和 KNN 四种算法的适用场景对比。</p>
+        <div class="card-footer">
+          <span>📅 2026-06-29</span>
+          <span>🤖 AI 生成</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag cyan">读书摘要</span>
+        <h3>《深度学习》第3章笔记</h3>
+        <p>概率论与信息论基础概念的读书笔记，包含关键公式和直觉理解。</p>
+        <div class="card-footer">
+          <span>📅 2026-06-27</span>
+          <span>📖 阅读笔记</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag green">课程笔记</span>
+        <h3>矩阵运算速查表</h3>
+        <p>矩阵加法、乘法、转置、求逆的运算规则和常用性质速查。</p>
+        <div class="card-footer">
+          <span>📅 2026-06-25</span>
+          <span>🏷 5 个标签</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Placeholder for future expansion -->
+    <div class="section">
+      <div class="empty-state">
+        <div class="icon">🤖</div>
+        <h3>AI 笔记助手即将上线</h3>
+        <p>更多智能功能（如 AI 自动摘要、知识图谱关联、智能标签）将在后续版本中扩展</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

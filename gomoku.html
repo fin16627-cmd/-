@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 五子棋</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html" class="active">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="gomoku-page">
+
+      <!-- Left Panel - Game Info -->
+      <div class="gomoku-info">
+        <div class="info-header">
+          <h1>♟️ 五子棋</h1>
+          <p>人机对弈，挑战 AI 棋手</p>
+        </div>
+
+        <!-- Game Status -->
+        <div class="game-status-card">
+          <div class="status-indicator ready" id="statusIndicator">
+            <span class="status-dot"></span>
+            <span id="statusText">请落子</span>
+          </div>
+          <div class="turn-info">
+            <div class="turn-item">
+              <span class="stone-icon black-stone"></span>
+              <span>你（黑棋）</span>
+            </div>
+            <div class="turn-item">
+              <span class="stone-icon white-stone"></span>
+              <span>AI（白棋）</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Difficulty -->
+        <div class="game-controls">
+          <label class="control-label">AI 难度</label>
+          <div class="difficulty-btns">
+            <button class="diff-btn" data-level="1" onclick="setDifficulty(1)">简单</button>
+            <button class="diff-btn active" data-level="2" onclick="setDifficulty(2)">中等</button>
+            <button class="diff-btn" data-level="3" onclick="setDifficulty(3)">困难</button>
+          </div>
+        </div>
+
+        <!-- Score -->
+        <div class="game-score">
+          <div class="score-item">
+            <span class="score-label">你赢了</span>
+            <span class="score-value" id="playerWins">0</span>
+          </div>
+          <div class="score-item">
+            <span class="score-label">平局</span>
+            <span class="score-value" id="drawCount">0</span>
+          </div>
+          <div class="score-item">
+            <span class="score-label">AI 赢了</span>
+            <span class="score-value" id="aiWins">0</span>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="game-actions">
+          <button class="btn btn-primary" onclick="newGame()">🔄 新游戏</button>
+          <button class="btn btn-outline" onclick="undoMove()">↩ 悔棋</button>
+        </div>
+
+        <!-- Move History -->
+        <div class="move-history">
+          <label class="control-label">落子记录</label>
+          <div class="history-list" id="historyList">
+            <span class="history-empty">暂无记录</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right - Game Board (div grid) -->
+      <div class="gomoku-board-wrapper">
+        <div class="board-container">
+          <div id="boardGrid" class="board-grid"></div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gomoku.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 首页</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-badge">AI 驱动 · 智能学习</div>
+      <h1>用 <span class="gradient-text">人工智能</span> 重新定义<br>你的学习方式</h1>
+      <p>AI 学习辅助系统整合了智能课程推荐、自适应测验、知识图谱分析和学习行为追踪等核心能力，为每位学习者打造个性化的学习路径。</p>
+      <div class="hero-buttons">
+        <a href="courses.html" class="btn btn-primary">🚀 开始学习</a>
+        <a href="#features" class="btn btn-outline">了解更多 ↓</a>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="section-header">
+        <h2>核心功能</h2>
+        <p>六大功能模块，全方位提升学习效率</p>
+      </div>
+      <div class="features-grid">
+        <a href="courses.html" class="feature-card">
+          <div class="feature-icon blue">📚</div>
+          <h3>智能课程</h3>
+          <p>AI 根据你的知识水平自动推荐课程，智能调节学习节奏，提供个性化学习体验。</p>
+        </a>
+        <a href="quiz.html" class="feature-card">
+          <div class="feature-icon purple">🧪</div>
+          <h3>自适应测验</h3>
+          <p>基于知识掌握程度动态生成练习题，精准定位薄弱环节，高效巩固知识。</p>
+        </a>
+        <a href="notes.html" class="feature-card">
+          <div class="feature-icon cyan">📝</div>
+          <h3>智能笔记</h3>
+          <p>AI 辅助整理学习笔记，自动提取关键概念，构建知识关联网络。</p>
+        </a>
+        <a href="progress.html" class="feature-card">
+          <div class="feature-icon green">📊</div>
+          <h3>学习分析</h3>
+          <p>可视化学习进度与行为数据，智能生成学习报告，科学规划学习计划。</p>
+        </a>
+        <a href="chat.html" class="feature-card">
+          <div class="feature-icon pink">🤖</div>
+          <h3>智能助手</h3>
+          <p>集成智能问答、文本摘要、学习计划生成和知识点解释四大 AI 能力，一站式学习辅助工具。</p>
+        </a>
+        <a href="gomoku.html" class="feature-card">
+          <div class="feature-icon cyan">♟️</div>
+          <h3>五子棋对弈</h3>
+          <p>与 AI 棋手对弈五子棋，支持简单/中等/困难三档难度，学习之余放松大脑。</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section">
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">精品课程</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">10K+</div>
+          <div class="stat-label">智能题库</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">98%</div>
+          <div class="stat-label">用户满意度</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">AI 在线辅助</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+      <div class="section-header">
+        <h2>如何运作</h2>
+        <p>三步开启你的智能学习之旅</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon blue">①</div>
+          <h3>设定学习目标</h3>
+          <p>告诉 AI 你想学习的内容和目标，系统会自动规划最优学习路径。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple">②</div>
+          <h3>智能学习</h3>
+          <p>按照个性化路径学习课程，AI 实时调整内容难度和学习节奏。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon cyan">③</div>
+          <h3>持续进步</h3>
+          <p>通过智能测验和数据分析追踪进度，不断优化学习策略。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统 — 让学习更智能、更高效</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

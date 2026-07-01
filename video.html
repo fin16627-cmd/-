@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 休闲时刻</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html" class="active">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-header">
+      <h1>🎬 休闲时刻</h1>
+      <p>学累了？看个视频放松一下</p>
+    </div>
+
+    <div class="video-page">
+      <div class="video-wrapper">
+        <video controls preload="metadata" class="video-player">
+          <source src="media/video.mp4" type="video/mp4">
+          您的浏览器不支持视频播放。
+        </video>
+      </div>
+
+      <div class="video-tips">
+        <div class="tip-card">
+          <span class="tip-icon">☕</span>
+          <div>
+            <h3>适当休息</h3>
+            <p>每学习 45 分钟，建议休息 10 分钟</p>
+          </div>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon">👁️</span>
+          <div>
+            <h3>保护眼睛</h3>
+            <p>观看时保持适当距离，注意用眼卫生</p>
+          </div>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon">🧘</span>
+          <div>
+            <h3>放松身心</h3>
+            <p>站起来活动一下，伸展身体</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

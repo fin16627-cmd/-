@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 智能测验</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html" class="active">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1>🧪 智能测验</h1>
+      <p>AI 自适应出题，精准定位你的知识薄弱点</p>
+    </div>
+
+    <!-- Quiz Mode Cards -->
+    <div class="section">
+      <div class="section-header">
+        <h2>选择测验模式</h2>
+        <p>多种测验方式满足不同学习需求</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon blue">⚡</div>
+          <h3>快速练习</h3>
+          <p>10 道精选题目，利用碎片时间快速巩固知识点。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple">🎯</div>
+          <h3>专项突破</h3>
+          <p>针对特定知识领域深度练习，精准攻克薄弱环节。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon cyan">📋</div>
+          <h3>模拟考试</h3>
+          <p>全真模拟考试环境，检验阶段性学习成果。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Quizzes -->
+    <div class="section">
+      <div class="section-header">
+        <h2>最近测验</h2>
+        <p>继续你的测验或回顾历史记录</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <span class="card-tag green">已完成</span>
+        <h3>Python 基础语法测验</h3>
+        <p>变量、数据类型、控制流和函数基础知识检测。</p>
+        <div class="card-footer">
+          <span>✅ 得分：85/100</span>
+          <span>📅 2026-06-28</span>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag blue">进行中</span>
+        <h3>机器学习算法测验</h3>
+        <p>涵盖监督学习与非监督学习的核心算法知识。</p>
+        <div class="card-footer">
+          <span>📝 已完成 8/20 题</span>
+          <span>▶ 继续</span>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag purple">未开始</span>
+        <h3>线性代数综合测验</h3>
+        <p>向量空间、矩阵运算和线性变换的综合考察。</p>
+        <div class="card-footer">
+          <span>📖 25 道题</span>
+          <span>⏱ 约 30 分钟</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Placeholder for future expansion -->
+    <div class="section">
+      <div class="empty-state">
+        <div class="icon">🤖</div>
+        <h3>AI 出题引擎即将上线</h3>
+        <p>更多智能功能（如 AI 自动生成题目、错题智能分析）将在后续版本中扩展</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

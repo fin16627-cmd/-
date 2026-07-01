@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 智能助手</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger active">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content chat-page">
+    <div class="chat-layout">
+
+      <!-- Left Sidebar - Module Tabs -->
+      <aside class="chat-sidebar" id="chatSidebar">
+        <div class="sidebar-header">
+          <span class="sidebar-title">AI 助手</span>
+        </div>
+        <div class="sidebar-modules">
+          <button class="module-tab active" data-module="qa" onclick="switchModule('qa')">
+            <span class="module-icon">💬</span>
+            <span class="module-label">智能问答</span>
+          </button>
+          <button class="module-tab" data-module="summary" onclick="switchModule('summary')">
+            <span class="module-icon">📄</span>
+            <span class="module-label">文本摘要</span>
+          </button>
+          <button class="module-tab" data-module="plan" onclick="switchModule('plan')">
+            <span class="module-icon">📅</span>
+            <span class="module-label">学习计划</span>
+          </button>
+          <button class="module-tab" data-module="explain" onclick="switchModule('explain')">
+            <span class="module-icon">💡</span>
+            <span class="module-label">知识解释</span>
+          </button>
+        </div>
+        <div class="sidebar-footer">
+          <button class="sidebar-new-chat" onclick="clearChat()">
+            <span>＋</span> 新建对话
+          </button>
+        </div>
+      </aside>
+
+      <!-- Mobile sidebar toggle -->
+      <button class="sidebar-mobile-toggle" id="sidebarToggle" onclick="toggleSidebar()">
+        ☰
+      </button>
+
+      <!-- Right - Chat Area -->
+      <div class="chat-container">
+
+        <!-- Chat Header -->
+        <div class="chat-header">
+          <div class="chat-header-info">
+            <div class="chat-avatar" id="chatAvatar">💬</div>
+            <div>
+              <h2 id="chatTitle">智能问答</h2>
+              <span class="chat-status" id="chatSubtitle">● 在线 · 输入问题，AI 为你解答</span>
+            </div>
+          </div>
+          <div class="chat-header-actions">
+            <span class="chat-module-badge" id="moduleBadge">智能问答</span>
+          </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <!-- Quick Questions -->
+        <div class="chat-quick-questions" id="quickQuestions"></div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-area">
+          <div class="chat-input-wrapper">
+            <textarea
+              id="chatInput"
+              class="chat-input"
+              placeholder="输入你的学习问题..."
+              rows="1"
+              onkeydown="handleKeyDown(event)"
+              oninput="autoResize(this)"
+            ></textarea>
+            <button class="chat-send-btn" id="sendBtn" onclick="sendMessage()">
+              <span class="send-icon">➤</span>
+            </button>
+          </div>
+          <div class="chat-hint">按 Enter 发送，Shift + Enter 换行</div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

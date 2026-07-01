@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 课程学习</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html" class="active">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1>📚 课程学习</h1>
+      <p>AI 智能推荐课程，按你的节奏高效学习</p>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="搜索课程..." id="courseSearch">
+      </div>
+      <button class="filter-btn active">全部</button>
+      <button class="filter-btn">编程</button>
+      <button class="filter-btn">AI</button>
+      <button class="filter-btn">数学</button>
+      <button class="filter-btn">设计</button>
+    </div>
+
+    <!-- Course Cards -->
+    <div class="card-grid">
+
+      <div class="card">
+        <span class="card-tag blue">编程</span>
+        <h3>Python 编程入门</h3>
+        <p>从零开始学习 Python 编程语言，掌握基础语法、数据结构和面向对象编程。</p>
+        <div class="card-footer">
+          <span>📖 24 课时</span>
+          <span>⭐ AI 推荐</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag purple">AI</span>
+        <h3>机器学习基础</h3>
+        <p>理解机器学习核心算法，包括回归、分类、聚类和神经网络基础。</p>
+        <div class="card-footer">
+          <span>📖 32 课时</span>
+          <span>⭐ 热门</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag cyan">AI</span>
+        <h3>深度学习与神经网络</h3>
+        <p>深入学习 CNN、RNN、Transformer 等架构，掌握前沿 AI 技术。</p>
+        <div class="card-footer">
+          <span>📖 40 课时</span>
+          <span>🔥 进阶</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag green">数学</span>
+        <h3>线性代数精讲</h3>
+        <p>系统学习向量、矩阵、特征值等核心概念，为 AI 学习打下数学基础。</p>
+        <div class="card-footer">
+          <span>📖 20 课时</span>
+          <span>📘 基础</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag pink">设计</span>
+        <h3>UI/UX 设计原理</h3>
+        <p>学习用户界面与用户体验设计的基本原则，掌握原型设计工具。</p>
+        <div class="card-footer">
+          <span>📖 18 课时</span>
+          <span>✨ 新课</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="card-tag blue">编程</span>
+        <h3>Web 全栈开发</h3>
+        <p>从前端到后端全面学习现代 Web 开发技术栈，构建完整应用。</p>
+        <div class="card-footer">
+          <span>📖 48 课时</span>
+          <span>⭐ AI 推荐</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Placeholder for future expansion -->
+    <div class="section">
+      <div class="empty-state">
+        <div class="icon">🤖</div>
+        <h3>AI 课程助手即将上线</h3>
+        <p>更多智能功能（如 AI 答疑、学习路径规划）将在后续版本中扩展</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

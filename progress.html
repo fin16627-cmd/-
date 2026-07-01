@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 学习辅助系统 - 学习进度</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo">🧠</div>
+      <span>AI Learn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智慧学习</a>
+        <div class="dropdown-menu">
+          <a href="courses.html">课程学习</a>
+          <a href="quiz.html">智能测验</a>
+          <a href="notes.html">笔记管理</a>
+          <a href="progress.html" class="active">学习进度</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-trigger">智能助手</a>
+        <div class="dropdown-menu">
+          <a href="chat.html#qa">智能问答</a>
+          <a href="chat.html#summary">文本摘要</a>
+          <a href="chat.html#plan">学习计划</a>
+          <a href="chat.html#explain">知识点解释</a>
+        </div>
+      </div>
+      <a href="gomoku.html">五子棋</a>
+      <a href="video.html">休闲时刻</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1>📊 学习进度</h1>
+      <p>追踪你的学习数据，AI 分析助你持续进步</p>
+    </div>
+
+    <!-- Overview Stats -->
+    <div class="section">
+      <div class="section-header">
+        <h2>学习概览</h2>
+        <p>你的学习数据一览</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-number">12</div>
+          <div class="stat-label">已学课程</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">86h</div>
+          <div class="stat-label">学习时长</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">23</div>
+          <div class="stat-label">完成测验</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">92%</div>
+          <div class="stat-label">平均正确率</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Current Courses Progress -->
+    <div class="section">
+      <div class="section-header">
+        <h2>进行中的课程</h2>
+        <p>继续学习，保持进度</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <span class="card-tag blue">进行中</span>
+        <h3>Python 编程入门</h3>
+        <p>当前进度：第 16/24 课 · 函数高级用法</p>
+        <div class="card-footer">
+          <span>📈 67% 完成</span>
+          <span>▶ 继续学习</span>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag purple">进行中</span>
+        <h3>机器学习基础</h3>
+        <p>当前进度：第 8/32 课 · 线性回归</p>
+        <div class="card-footer">
+          <span>📈 25% 完成</span>
+          <span>▶ 继续学习</span>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag green">已完成</span>
+        <h3>线性代数精讲</h3>
+        <p>全部课程已完成，测验得分 95/100。</p>
+        <div class="card-footer">
+          <span>📈 100% 完成</span>
+          <span>🏆 优秀</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Weekly Activity -->
+    <div class="section">
+      <div class="section-header">
+        <h2>本周学习活跃</h2>
+        <p>保持学习节奏，养成良好习惯</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon blue">📅</div>
+          <h3>连续学习 7 天</h3>
+          <p>你已经连续学习一整周，保持这个好习惯！</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon green">⏱</div>
+          <h3>日均 1.5 小时</h3>
+          <p>本周平均每天学习 1.5 小时，学习节奏稳定。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple">🔥</div>
+          <h3>知识掌握 +15%</h3>
+          <p>相比上周，你的综合知识掌握度提升了 15%。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Placeholder for future expansion -->
+    <div class="section">
+      <div class="empty-state">
+        <div class="icon">🤖</div>
+        <h3>AI 学习分析即将上线</h3>
+        <p>更多智能功能（如学习趋势图表、AI 学习建议、知识雷达图）将在后续版本中扩展</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 AI Learn · AI 学习辅助系统</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
